@@ -1,0 +1,95 @@
+/* Gruvbox colors for the dark mode */
+/* https://github.com/morhetz/gruvbox */
+@define-color DARK_0         #1d2021;
+@define-color DARK_1         #282828;
+@define-color DARK_2         #32302f;
+@define-color DARK_3         #3c3836;
+@define-color DARK_4         #504945;
+@define-color DARK_5         #665c54;
+@define-color LIGHT_0        #f9f5d7;
+@define-color LIGHT_1        #fbf1c7;
+@define-color LIGHT_2        #f2e5bc;
+@define-color LIGHT_3        #ebdbb2;
+@define-color LIGHT_4        #d5c4a1;
+@define-color LIGHT_5        #bdae93;
+@define-color RED            #cc241d;
+@define-color GREEN          #98971a;
+@define-color YELLOW         #d79921;
+@define-color BLUE           #458588;
+@define-color PURPLE         #b16286;
+@define-color AQUA           #689d6a;
+@define-color ORANGE         #d65d0e;
+@define-color GRAY           #928374;
+@define-color BRIGHT_RED     #fb4934;
+@define-color BRIGHT_GREEN   #b8bb26;
+@define-color BRIGHT_YELLOW  #fabd2f;
+@define-color BRIGHT_BLUE    #83a598;
+@define-color BRIGHT_PURPLE  #d3869b;
+@define-color BRIGHT_AQUA    #8ec07c;
+@define-color BRIGHT_ORANGE  #fe8019;
+@define-color BRIGHT_GRAY    #a89984;
+@define-color BACKGROUND     @DARK_1;
+@define-color FOREGROUND     @LIGHT_3;
+
+* {
+  font-family: RobotoMono Nerd Font Mono;
+  font-size: 10px;
+}
+
+window {
+  opacity: 0.9;
+  margin: 5px;
+  padding: 10px;
+  border: 2px solid @BRIGHT_GREEN;
+  border-radius: 0px;
+  background-color: @BACKGROUND;
+}
+
+#input {
+  margin-bottom: 5px;
+  border: none;
+  border-radius: 0px;
+  border-bottom: 1px solid @BRIGHT_GREEN;
+  color: @FOREGROUND;
+  background-color: @BACKGROUND;
+}
+
+#input:selected {
+  border-bottom: 1px solid @BRIGHT_GREEN;
+}
+
+#inner-box {
+  background-color: @DARK_2;
+}
+
+#outer-box {
+  margin: 1px;
+  padding: 10px;
+  border: none;
+  border-radius: 0px;
+  background-color: @BACKGROUND;
+}
+
+#scroll {
+  margin: 0px;
+  border: none;
+}
+
+#text {
+  padding: 2px;
+  color: @FOREGROUND;
+}
+
+#text:selected {
+  padding: 2px;
+  color: @BACKGROUND;
+  font-weight: bold;
+}
+
+#entry:nth-child(even){
+  background-color: @DARK_3;
+}
+
+#entry:selected {
+  background-color: @BRIGHT_BLUE;
+}
